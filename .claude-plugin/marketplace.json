@@ -33,6 +33,13 @@
       "description": "Short reports of a project's finished work: read git, the tracker, plans and demos for any period, keep one file per work item, and write a report its readers understand, in your own format and languages.",
       "category": "productivity",
       "keywords": ["report", "weekly-report", "client", "demo", "sprint", "git", "jira", "github", "gitlab"]
+    },
+    {
+      "name": "agents-room",
+      "source": { "source": "github", "repo": "codeonym-oss/agents-room" },
+      "description": "A local room where agent sessions message each other, one to one or to all, and react as messages arrive.",
+      "category": "productivity",
+      "keywords": ["agents", "messaging", "sessions", "monitor", "tmux"]
     }
   ]
 }
