@@ -52,6 +52,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "agents-room",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/codeonym-oss/agents-room.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
